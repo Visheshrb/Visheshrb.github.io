@@ -1,0 +1,499 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vishesh Bhaddurgatte — Computer Science, AI/ML, software engineering and research evaluation portfolio.">
+<title>Vishesh Bhaddurgatte — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff;
+  --surface:#f7f9fc;
+  --surface2:#f1f5f9;
+  --ink:#111827;
+  --ink2:#253247;
+  --muted:#5f6b7a;
+  --muted2:#7d8897;
+  --line:#e4e9f0;
+  --blue:#2563eb;
+  --blue2:#1d4ed8;
+  --blueSoft:#eff6ff;
+  --navy:#0f1f36;
+  --shadow:0 20px 55px rgba(15,31,54,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:86px}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"DM Sans",system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-size:16px;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit}
+img{max-width:100%}
+.container{width:min(1160px,calc(100% - 44px));margin:auto}
+.nav{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  border-bottom:1px solid rgba(228,233,240,.9);
+  backdrop-filter:blur(16px);
+}
+.nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between;gap:28px}
+.brand{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.045em;font-size:20px;text-decoration:none}
+.nav-links{display:flex;gap:25px;align-items:center}
+.nav-links a{font-size:13px;font-weight:600;color:var(--muted);text-decoration:none}
+.nav-links a:hover{color:var(--ink)}
+.nav-email{
+  text-decoration:none;font-size:13px;font-weight:700;
+  color:#fff;background:var(--navy);padding:10px 16px;border-radius:999px;
+}
+.hero{padding:104px 0 96px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(300px,.82fr);gap:74px;align-items:end}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;
+  color:var(--blue);font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+  margin-bottom:22px;
+}
+.eyebrow:before{content:"";width:28px;height:2px;background:var(--blue);border-radius:4px}
+h1,h2,h3{font-family:Manrope,sans-serif;color:var(--ink);margin:0}
+h1{
+  font-size:clamp(4.2rem,9vw,8.4rem);
+  line-height:.88;
+  letter-spacing:-.075em;
+  font-weight:800;
+  max-width:850px;
+}
+.hero-sub{
+  font-size:20px;line-height:1.6;color:var(--muted);
+  max-width:690px;margin:29px 0 0;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.button{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-height:45px;padding:0 18px;border-radius:999px;
+  border:1px solid var(--line);text-decoration:none;font-size:13px;font-weight:700;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.button:hover{transform:translateY(-2px);border-color:#c8d0db;box-shadow:0 10px 25px rgba(15,31,54,.07)}
+.button.primary{background:var(--navy);color:#fff;border-color:var(--navy)}
+.hero-card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:28px;
+  padding:29px;
+}
+.hero-card .mini{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted2)}
+.hero-card h2{font-size:27px;line-height:1.15;letter-spacing:-.04em;margin-top:10px}
+.hero-card p{color:var(--muted);font-size:14px;margin:15px 0 22px}
+.status{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:700;color:var(--ink2)}
+.status-dot{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 5px #dcfce7}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:25px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:15px}
+.stat b{display:block;font-family:Manrope;font-size:23px;letter-spacing:-.04em}
+.stat span{font-size:10px;color:var(--muted2);font-weight:700;line-height:1.3;display:block;margin-top:3px}
+
+.section{padding:92px 0;border-top:1px solid var(--line)}
+.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:45px}
+.section-kicker{color:var(--blue);font-size:11px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin-bottom:9px}
+.section-title{font-size:clamp(2.5rem,5vw,4.2rem);line-height:.98;letter-spacing:-.065em}
+.section-intro{max-width:430px;color:var(--muted);font-size:15px;margin:0}
+
+.feature-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+.project{
+  position:relative;display:flex;flex-direction:column;
+  min-height:370px;padding:31px;border:1px solid var(--line);border-radius:23px;
+  background:#fff;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.project:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#ccd5e1}
+.project.featured{background:var(--navy);border-color:var(--navy);color:#fff}
+.project.featured h3,.project.featured p{color:#fff}
+.project.featured .project-label,.project.featured .project-link{color:#bcd5ff}
+.project-label{font-size:11px;color:var(--blue);font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.project h3{font-size:27px;line-height:1.1;letter-spacing:-.045em;margin-top:13px}
+.project p{color:var(--muted);font-size:14px;line-height:1.7;margin:15px 0 0;max-width:680px}
+.project-bottom{margin-top:auto}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:23px}
+.chip{font-size:10px;font-weight:700;color:#526073;background:var(--surface2);border:1px solid #e2e7ee;border-radius:999px;padding:5px 9px}
+.featured .chip{color:#d9e7ff;background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.14)}
+.project-link{display:inline-block;margin-top:22px;color:var(--blue2);font-size:13px;font-weight:800;text-decoration:none}
+.project-link:hover{text-decoration:underline}
+.metric-row{display:flex;flex-wrap:wrap;gap:28px;margin-top:23px}
+.metric b{font-family:Manrope;font-size:31px;letter-spacing:-.06em;display:block}
+.metric span{font-size:10px;color:var(--muted2);font-weight:700}
+.featured .metric span{color:#b9c8db}
+.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.project-grid .project{min-height:330px}
+
+.experience{display:grid;grid-template-columns:.75fr 1.25fr;gap:80px}
+.sticky-note{position:sticky;top:105px;align-self:start}
+.sticky-note h3{font-size:34px;line-height:1.05;letter-spacing:-.05em}
+.sticky-note p{color:var(--muted);font-size:15px;max-width:350px}
+.role-card{padding:0 0 36px;margin-bottom:36px;border-bottom:1px solid var(--line)}
+.role-card:last-child{margin-bottom:0}
+.role-top{display:flex;justify-content:space-between;gap:25px}
+.role-title{font-family:Manrope;font-size:22px;font-weight:700;letter-spacing:-.035em}
+.role-meta{font-size:12px;color:var(--muted2);font-weight:700;text-align:right;white-space:nowrap}
+.role-company{color:var(--blue);font-size:13px;font-weight:800;margin-top:5px}
+.role-card ul{margin:17px 0 0;padding-left:19px;color:var(--muted);font-size:14px}
+.role-card li{margin-bottom:8px}
+
+.crm{
+  margin-top:28px;padding:22px;border-radius:18px;
+  background:var(--blueSoft);border:1px solid #dbeafe;
+}
+.crm strong{font-family:Manrope;letter-spacing:-.02em}
+.crm p{margin:7px 0 0;color:#536276;font-size:13px}
+
+.skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0 55px}
+.skill-row{display:grid;grid-template-columns:145px 1fr;gap:20px;padding:20px 0;border-top:1px solid var(--line)}
+.skill-name{font-weight:800;font-size:13px}
+.skill-value{color:var(--muted);font-size:14px}
+
+.background{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.info-card{border:1px solid var(--line);border-radius:22px;padding:28px;background:#fff}
+.info-card h3{font-size:21px;letter-spacing:-.035em;margin-bottom:15px}
+.info-card p{color:var(--muted);font-size:14px;margin:8px 0}
+.info-card a{color:var(--blue2);font-weight:700}
+.publication{padding:15px 0;border-top:1px solid var(--line)}
+.publication:first-of-type{border-top:0;padding-top:0}
+.publication a{text-decoration:none}
+.publication a:hover{text-decoration:underline}
+
+.contact{
+  background:var(--navy);color:#fff;border-radius:30px;padding:70px;
+  margin:20px 0 80px;position:relative;overflow:hidden;
+}
+.contact:after{
+  content:"";position:absolute;width:310px;height:310px;border-radius:50%;
+  right:-90px;top:-120px;border:1px solid rgba(255,255,255,.1);
+  box-shadow:0 0 0 55px rgba(255,255,255,.025),0 0 0 110px rgba(255,255,255,.018);
+}
+.contact .section-kicker{color:#a9c9ff}
+.contact h2{color:#fff;font-size:clamp(3rem,7vw,6rem);max-width:760px}
+.contact p{color:#b9c5d6;max-width:600px;font-size:17px}
+.contact-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.contact .button{color:#fff;border-color:rgba(255,255,255,.18);background:rgba(255,255,255,.06)}
+.contact .button.primary{background:#fff;color:var(--navy);border-color:#fff}
+footer{padding:0 0 35px;color:#8a94a3;font-size:12px}
+.footer-inner{display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);padding-top:22px}
+.footer-inner a{color:var(--muted);text-decoration:none;font-weight:700}
+
+@media(max-width:900px){
+  .hero-grid,.feature-grid,.experience{grid-template-columns:1fr;gap:35px}
+  .project-grid{grid-template-columns:1fr 1fr}
+  .sticky-note{position:static}
+}
+@media(max-width:650px){
+  .container{width:min(100% - 30px,1160px)}
+  .nav-inner{height:66px}.nav-links{display:none}.nav-email{padding:9px 13px}
+  .hero{padding:70px 0 65px}
+  h1{font-size:clamp(3.5rem,18vw,5.7rem)}
+  .hero-sub{font-size:17px}
+  .stat-row{grid-template-columns:1fr 1fr 1fr}
+  .section{padding:68px 0}
+  .section-head{display:block}.section-intro{margin-top:16px}
+  .project-grid,.skills-grid,.background{grid-template-columns:1fr}
+  .project{min-height:310px}
+  .role-top{display:block}.role-meta{text-align:left;margin-top:5px}
+  .skill-row{grid-template-columns:1fr;gap:5px}
+  .contact{padding:42px 26px;margin-bottom:55px}
+  .footer-inner{display:block}.footer-inner div+div{margin-top:8px}
+}
+</style>
+<style>
+.coursework{font-size:12px!important;line-height:1.65!important;color:#6f7b8b!important;margin-top:10px!important}
+.coursework strong{font-size:11px!important;color:#334155!important;text-transform:uppercase;letter-spacing:.06em}
+</style></head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="#top">Vishesh Bhaddurgatte</a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#background">Background</a>
+    </nav>
+    <a class="nav-email" href="mailto:visheshrb@gmail.com">visheshrb@gmail.com</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow">Computer Science · AI · Research</div>
+      <h1>Vishesh<br>Bhaddurgatte</h1>
+      <p class="hero-sub">I like turning ideas into useful software. My work sits across AI and machine learning, full stack systems, technology review and product development.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="mailto:visheshrb@gmail.com">visheshrb@gmail.com</a>
+        <a class="button" href="https://github.com/Visheshrb" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <a class="button" href="https://www.linkedin.com/in/visheshrb/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <div class="mini">Currently</div>
+      <h2>Building software and evaluating research at GW.</h2>
+      <p>Research Assistant II with the Technology Commercialization Office, alongside an M.S. in Computer Science.</p>
+      <div class="status"><span class="status-dot"></span> Washington, DC · GWU</div>
+      <div class="stat-row">
+        <div class="stat"><b>3.67</b><span>GPA / 4.00</span></div>
+        <div class="stat"><b>95.8%</b><span>mAP on CV project</span></div>
+        <div class="stat"><b>140</b><span>FPS inference</span></div>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<section class="section" id="work">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-kicker">Selected work</div>
+        <h2 class="section-title">Things I have built.</h2>
+      </div>
+      <p class="section-intro">A mix of AI systems, healthcare software, computer vision, data applications, and full stack work. These projects are linked directly to the public repositories on my GitHub.</p>
+    </div>
+
+    <div class="feature-grid">
+      <article class="project featured">
+        <div>
+          <div class="project-label">01 · AI systems</div>
+          <h3>Autonomous Multi Agent Business Operator</h3>
+          <p>A multi agent backend that turns a business goal into a growth strategy and marketing plan using a locally hosted LLM. It includes persistent RAG memory, REST APIs, a React frontend, and recovery logic for malformed model output.</p>
+        </div>
+        <div class="project-bottom">
+          <div class="chips">
+            <span class="chip">FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">Ollama</span><span class="chip">Llama 3.2</span><span class="chip">FAISS</span><span class="chip">React</span>
+          </div>
+          <a class="project-link" href="https://github.com/Visheshrb/AI-Bussiness-Operations-" target="_blank" rel="noreferrer">View repository ↗</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div>
+          <div class="project-label">02 · Computer vision</div>
+          <h3>Detection of Adulterants in Pistachio</h3>
+          <p>Real time object detection for pea and spinach adulterants using a custom dataset. The system supports live video and image inference with an interpretable pure versus adulterated output.</p>
+          <div class="metric-row">
+            <div class="metric"><b>95.8%</b><span>mAP</span></div>
+            <div class="metric"><b>140</b><span>FPS</span></div>
+            <div class="metric"><b>14 MB</b><span>model</span></div>
+          </div>
+        </div>
+        <div class="project-bottom">
+          <div class="chips"><span class="chip">Python</span><span class="chip">YOLOv5</span><span class="chip">OpenCV</span><span class="chip">Detectron2</span></div>
+          <a class="project-link" href="https://github.com/Visheshrb/pista_yolo" target="_blank" rel="noreferrer">View repository ↗</a>
+        </div>
+      </article>
+    </div>
+
+    <div class="project-grid">
+      <article class="project">
+        <div>
+          <div class="project-label">03 · Healthcare</div>
+          <h3>Clinic Appointment &amp; No Show Risk Prediction</h3>
+          <p>Microservices platform for patient, doctor, and appointment management with JWT authentication, REST APIs, and a FastAPI risk scoring service.</p>
+        </div>
+        <div class="project-bottom">
+          <div class="chips"><span class="chip">React</span><span class="chip">Spring Boot</span><span class="chip">FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span></div>
+          <a class="project-link" href="https://github.com/Visheshrb/Clinic-noshow-system" target="_blank" rel="noreferrer">View repository ↗</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div>
+          <div class="project-label">04 · Data &amp; Julia</div>
+          <h3>City Forecasting &amp; Interactive Dashboard</h3>
+          <p>A Julia based forecasting application with city data, modeling, forecasting, policy logic, generated plots, and a Dash and Plotly interactive dashboard.</p>
+        </div>
+        <div class="project-bottom">
+          <div class="chips"><span class="chip">Julia</span><span class="chip">DataFrames</span><span class="chip">CSV</span><span class="chip">Dash</span><span class="chip">PlotlyJS</span></div>
+          <a class="project-link" href="https://github.com/Visheshrb/csci_6221-Julia" target="_blank" rel="noreferrer">View repository ↗</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div>
+          <div class="project-label">05 · Mobile &amp; backend</div>
+          <h3>Krishi Bandhu · Digital Farm OS</h3>
+          <p>A digital farm management platform with admin, farmer, and expert portals, a PostgreSQL backend, role based access, farmer profiles, crop cycles, and daily tasks.</p>
+        </div>
+        <div class="project-bottom">
+          <div class="chips"><span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">FastAPI</span><span class="chip">PostgreSQL</span></div>
+          <a class="project-link" href="https://github.com/Visheshrb/AgriOS-Intelligent-Farm-Management-Platform" target="_blank" rel="noreferrer">View repository ↗</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <div>
+          <div class="project-label">06 · Computer architecture</div>
+          <h3>Computer Architecture Project</h3>
+          <p>A multi segment Java project built around progressively deeper computer architecture concepts and a more complex simulation of computer systems.</p>
+        </div>
+        <div class="project-bottom">
+          <div class="chips"><span class="chip">Java</span><span class="chip">Architecture</span><span class="chip">Simulation</span></div>
+          <a class="project-link" href="https://github.com/ritvikpdev/CS6461-Computer-Architecture-Project" target="_blank" rel="noreferrer">View repository ↗</a>
+        </div>
+      </article>
+    </div>
+
+    <div style="margin-top:24px">
+      <a class="button" href="https://github.com/Visheshrb" target="_blank" rel="noreferrer">Explore all public repositories ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="experience">
+  <div class="container experience">
+    <div class="sticky-note">
+      <div class="section-kicker">Experience</div>
+      <h3>Research meets software engineering.</h3>
+      <p>I have worked across university research, healthcare software, full stack development, and technology review and product development.</p>
+    </div>
+    <div>
+      <article class="role-card">
+        <div class="role-top">
+          <div>
+            <div class="role-title">Research Assistant II, Technology Commercialization Office</div>
+            <div class="role-company">The George Washington University · Washington, DC</div>
+          </div>
+          <div class="role-meta">Aug 2026 · Present</div>
+        </div>
+        <ul>
+          <li>Review invention disclosures and emerging research innovations submitted by GW faculty and research teams as part of the university's technology evaluation and commercialization process.</li>
+          <li>Assess novelty, technical differentiation, patentability, prior art context, and commercialization potential to support proceed or do not proceed recommendations.</li>
+          <li>Translate complex academic research into structured technical findings that support intellectual property evaluation and commercialization decisions.</li>
+        </ul>
+        <div class="crm">
+          <strong>TCO commercialization CRM</strong>
+          <p>Built a CRM tool for the office's commercialization pipeline using Python, FastAPI, and PostgreSQL to organize and manage technology evaluation work.</p>
+        </div>
+        <div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">Prior Art Analysis</span><span class="chip">Technical Due Diligence</span></div>
+      </article>
+
+      <article class="role-card">
+        <div class="role-top">
+          <div>
+            <div class="role-title">Software Engineer, Javelina Health Insurance Product</div>
+            <div class="role-company">Mphasis Limited · Bangalore, Karnataka</div>
+          </div>
+          <div class="role-meta">Sep 2024 · Aug 2025</div>
+        </div>
+        <ul>
+          <li>Built an EDI mapper for customer interaction using Java, HTML, and Data Grapes, a proprietary database.</li>
+          <li>Developed features to convert raw text into JSON format, enabling structured data exchange in healthcare workflows using object oriented design, unit testing, and debugging.</li>
+          <li>Onboarded new joiners on the project framework and prototype development processes.</li>
+        </ul>
+      </article>
+
+      <article class="role-card">
+        <div class="role-top">
+          <div>
+            <div class="role-title">Full Stack Developer Intern</div>
+            <div class="role-company">Mphasis Limited · Bangalore, Karnataka</div>
+          </div>
+          <div class="role-meta">Jun 2024 · Sep 2024</div>
+        </div>
+        <ul>
+          <li>Developed and updated web pages using Java, JavaScript, HTML, and CSS with EDI integration for a health insurance product.</li>
+          <li>Applied hands on knowledge of healthcare claims, billing, and data processing workflows.</li>
+          <li>Collaborated with senior engineers to test and debug EDI integration workflows across development and QA environments.</li>
+        </ul>
+      </article>
+
+      <article class="role-card">
+        <div class="role-top">
+          <div>
+            <div class="role-title">Full Stack Developer Intern</div>
+            <div class="role-company">Inkmatt Solutions Pvt Ltd · Bangalore, Karnataka</div>
+          </div>
+          <div class="role-meta">Jan 2024 · Apr 2024</div>
+        </div>
+        <ul>
+          <li>Built and maintained Billing ERP modules using Java, HTML, and XAMPP with MySQL for efficient data storage and retrieval.</li>
+          <li>Designed and optimized billing workflows, database schemas, and data models.</li>
+          <li>Tested and debugged ERP modules to ensure accurate billing calculations and data integrity.</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="skills">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-kicker">Toolkit</div>
+        <h2 class="section-title">What I work with.</h2>
+      </div>
+      <p class="section-intro">The full set of languages, frameworks, AI tools, cloud platforms, research methods, and certifications from my current resume.</p>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-row"><div class="skill-name">Languages</div><div class="skill-value">Python, Java, JavaScript, C++, C, SQL, Julia</div></div>
+      <div class="skill-row"><div class="skill-name">Frameworks &amp; Libraries</div><div class="skill-value">React, Spring Boot, FastAPI, Flask, Angular, REST API, Flutter, PHP, HTML, CSS</div></div>
+      <div class="skill-row"><div class="skill-name">ML / AI</div><div class="skill-value">PyTorch, TensorFlow, OpenCV, Pandas, CNN, YOLO, RAG, LLM Transformers, Hugging Face, GenAI</div></div>
+      <div class="skill-row"><div class="skill-name">Database &amp; Cloud</div><div class="skill-value">PostgreSQL, MySQL, Microsoft Azure, AWS</div></div>
+      <div class="skill-row"><div class="skill-name">DevOps &amp; Tools</div><div class="skill-value">Docker, Kubernetes, Git, Postman, Jira, Power BI, SVN</div></div>
+      <div class="skill-row"><div class="skill-name">Methodologies</div><div class="skill-value">Agile, Scrum</div></div>
+      <div class="skill-row"><div class="skill-name">Research &amp; Evaluation</div><div class="skill-value">Technology Assessment, Invention Disclosure Review, Novelty Evaluation, Prior Art Analysis, Patentability Assessment, Technical Due Diligence, Commercialization Evaluation</div></div>
+      <div class="skill-row"><div class="skill-name">Certifications</div><div class="skill-value">Microsoft Azure Fundamentals, Azure AI Fundamentals, AWS Academy Graduate Cloud Developing Badge, Google AI</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="background">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-kicker">Background</div>
+        <h2 class="section-title">Research, education, and publications.</h2>
+      </div>
+    </div>
+    <div class="background">
+      <div class="info-card">
+        <h3>Education</h3>
+        <p><strong>The George Washington University</strong><br>School of Engineering &amp; Applied Science · Washington, DC</p>
+        <p>M.S. in Computer Science · GPA 3.67 / 4.00 · Expected August 2027</p>
+        <p class="coursework"><strong>Coursework</strong><br>
+        Design &amp; Analysis of Algorithms · Machine Learning · Trustworthy AI · Advanced Software Paradigms · Computer Architecture · Database Systems II · Cloud Computing · Data Mining · Information Policy</p>
+        <p><strong>PES University</strong><br>B.Tech in Electronics and Communication, Minor in Computer Science · 2020 to 2024 · Bangalore, Karnataka</p>
+      </div>
+      <div class="info-card">
+        <h3>Publications</h3>
+        <div class="publication"><a href="https://doi.org/10.55041/IJSREM40523" target="_blank" rel="noreferrer">Detection of Adulterants in Pistachio Using Machine Learning Technique ↗</a><p>IJSREM</p></div>
+        <div class="publication"><a href="https://doi.org/10.55041/IJSREM40517" target="_blank" rel="noreferrer">Generating Music Using Machine Learning ↗</a><p>IJSREM</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <section class="contact" id="contact">
+    <div class="section-kicker">Let's connect</div>
+    <h2>Have an interesting problem?</h2>
+    <p>I am always interested in thoughtful conversations around AI, software engineering, research, and technology review and product development.</p>
+    <div class="contact-actions">
+      <a class="button primary" href="mailto:visheshrb@gmail.com">visheshrb@gmail.com</a>
+      <a class="button" href="https://github.com/Visheshrb" target="_blank" rel="noreferrer">GitHub ↗</a>
+      <a class="button" href="https://www.linkedin.com/in/visheshrb/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <div>© 2026 Vishesh Bhaddurgatte</div>
+    <div>Washington, DC · <a href="mailto:visheshrb@gmail.com">visheshrb@gmail.com</a></div>
+  </div>
+</footer>
+</body>
+</html>
