@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Vishesh Bhaddurgatte — Computer Science, AI/ML, software engineering and research evaluation portfolio.">
+<meta name="description" content="Vishesh Bhaddurgatte — software engineering, AI/ML, data systems, and healthcare technology portfolio.">
 <title>Vishesh Bhaddurgatte — Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -49,6 +49,7 @@ img{max-width:100%}
 .nav-links{display:flex;gap:25px;align-items:center}
 .nav-links a{font-size:13px;font-weight:600;color:var(--muted);text-decoration:none}
 .nav-links a:hover{color:var(--ink)}
+.menu-toggle{display:none;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:9px 13px;font:700 12px "DM Sans",sans-serif;cursor:pointer}
 .nav-email{
   text-decoration:none;font-size:13px;font-weight:700;
   color:#fff;background:var(--navy);padding:10px 16px;border-radius:999px;
@@ -191,7 +192,7 @@ footer{padding:0 0 35px;color:#8a94a3;font-size:12px}
 }
 @media(max-width:650px){
   .container{width:min(100% - 30px,1160px)}
-  .nav-inner{height:66px}.nav-links{display:none}.nav-email{padding:9px 13px}
+  .nav-inner{height:66px;gap:10px;position:relative}.brand{font-size:16px}.menu-toggle{display:inline-flex;margin-left:auto}.nav-email{display:none}.nav-links{display:none;position:absolute;top:65px;left:0;right:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links a{padding:11px 9px;border-bottom:1px solid var(--line)}.nav-links a:last-child{border-bottom:0}
   .hero{padding:70px 0 65px}
   h1{font-size:clamp(3.5rem,18vw,5.7rem)}
   .hero-sub{font-size:17px}
@@ -199,7 +200,7 @@ footer{padding:0 0 35px;color:#8a94a3;font-size:12px}
   .section{padding:68px 0}
   .section-head{display:block}.section-intro{margin-top:16px}
   .project-grid,.skills-grid,.background{grid-template-columns:1fr}
-  .project{min-height:310px}
+  .project{min-height:0;padding:24px}.project-grid{gap:14px}.project-grid .project{min-height:0}.project h3{font-size:24px}.project p{font-size:14px}.metric-row{gap:18px}.metric b{font-size:27px}
   .role-top{display:block}.role-meta{text-align:left;margin-top:5px}
   .skill-row{grid-template-columns:1fr;gap:5px}
   .contact{padding:42px 26px;margin-bottom:55px}
@@ -215,7 +216,8 @@ footer{padding:0 0 35px;color:#8a94a3;font-size:12px}
 <header class="nav">
   <div class="container nav-inner">
     <a class="brand" href="#top">Vishesh Bhaddurgatte</a>
-    <nav class="nav-links" aria-label="Primary navigation">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-links">Menu</button>
+    <nav class="nav-links" id="primary-links" aria-label="Primary navigation">
       <a href="#work">Work</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
@@ -229,9 +231,9 @@ footer{padding:0 0 35px;color:#8a94a3;font-size:12px}
 <section class="hero">
   <div class="container hero-grid">
     <div>
-      <div class="eyebrow">Computer Science · AI · Research</div>
+      <div class="eyebrow">Software Engineering · AI/ML · Product Development</div>
       <h1>Vishesh<br>Bhaddurgatte</h1>
-      <p class="hero-sub">I like turning ideas into useful software. My work sits across AI and machine learning, full stack systems, technology review and product development.</p>
+      <p class="hero-sub">Computer Science graduate student experienced in evaluating emerging university technologies and building full-stack applications, REST APIs, backend services, and data-driven solutions using AI/ML and database technologies.</p>
       <div class="hero-actions">
         <a class="button primary" href="mailto:visheshrb@gmail.com">visheshrb@gmail.com</a>
         <a class="button" href="https://github.com/Visheshrb" target="_blank" rel="noreferrer">GitHub ↗</a>
@@ -240,14 +242,9 @@ footer{padding:0 0 35px;color:#8a94a3;font-size:12px}
     </div>
     <aside class="hero-card">
       <div class="mini">Currently</div>
-      <h2>Building software and evaluating research at GW.</h2>
-      <p>Research Assistant II with the Technology Commercialization Office, alongside an M.S. in Computer Science.</p>
-      <div class="status"><span class="status-dot"></span> Washington, DC · GWU</div>
-      <div class="stat-row">
-        <div class="stat"><b>3.67</b><span>GPA / 4.00</span></div>
-        <div class="stat"><b>95.8%</b><span>mAP on CV project</span></div>
-        <div class="stat"><b>140</b><span>FPS inference</span></div>
-      </div>
+      <h2>Building software and evaluating emerging technologies at GW.</h2>
+      <p>Research Assistant II at GW’s Technology Commercialization Office, while pursuing an M.S. in Computer Science.</p>
+      <div class="status"><span class="status-dot"></span> Arlington, VA · GWU</div>
     </aside>
   </div>
 </section>
@@ -259,7 +256,7 @@ footer{padding:0 0 35px;color:#8a94a3;font-size:12px}
         <div class="section-kicker">Selected work</div>
         <h2 class="section-title">Things I have built.</h2>
       </div>
-      <p class="section-intro">A mix of AI systems, healthcare software, computer vision, data applications, and full stack work. These projects are linked directly to the public repositories on my GitHub.</p>
+      <p class="section-intro">Projects across AI systems, customer analytics, healthcare software, computer vision, and full-stack product development.</p>
     </div>
 
     <div class="feature-grid">
@@ -267,7 +264,7 @@ footer{padding:0 0 35px;color:#8a94a3;font-size:12px}
         <div>
           <div class="project-label">01 · AI systems</div>
           <h3>Autonomous Multi Agent Business Operator</h3>
-          <p>A multi agent backend that turns a business goal into a growth strategy and marketing plan using a locally hosted LLM. It includes persistent RAG memory, REST APIs, a React frontend, and recovery logic for malformed model output.</p>
+          <p>An AI-powered application that converts business goals into structured growth and marketing plans. Built a FastAPI backend with locally hosted Llama 3.2, persistent RAG memory using FAISS and Sentence-Transformers, PostgreSQL storage, REST APIs, and React integration with structured-output recovery logic.</p>
         </div>
         <div class="project-bottom">
           <div class="chips">
@@ -281,9 +278,7 @@ footer{padding:0 0 35px;color:#8a94a3;font-size:12px}
         <div>
           <div class="project-label">02 · Computer vision</div>
           <h3>Detection of Adulterants in Pistachio</h3>
-          <p>Real time object detection for pea and spinach adulterants using a custom dataset. The system supports live video and image inference with an interpretable pure versus adulterated output.</p>
-          <div class="metric-row">
-            <div class="metric"><b>95.8%</b><span>mAP</span></div>
+          <p>Developed a computer-vision pipeline to detect pea and spinach adulterants in pistachio samples using a custom-labeled dataset and YOLOv5. Implemented image and live-video inference with OpenCV and an interpretable pure-versus-adulterated output.</p>
             <div class="metric"><b>140</b><span>FPS</span></div>
             <div class="metric"><b>14 MB</b><span>model</span></div>
           </div>
@@ -300,51 +295,39 @@ footer{padding:0 0 35px;color:#8a94a3;font-size:12px}
         <div>
           <div class="project-label">03 · Healthcare</div>
           <h3>Clinic Appointment &amp; No Show Risk Prediction</h3>
-          <p>Microservices platform for patient, doctor, and appointment management with JWT authentication, REST APIs, and a FastAPI risk scoring service.</p>
+          <p>Healthcare appointment platform for patient, doctor, and appointment workflows, combining a React interface, Spring Boot services, PostgreSQL, JWT authentication, and a Python/FastAPI no-show risk-scoring component.</p>
         </div>
         <div class="project-bottom">
           <div class="chips"><span class="chip">React</span><span class="chip">Spring Boot</span><span class="chip">FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">Docker</span></div>
           <a class="project-link" href="https://github.com/Visheshrb/Clinic-noshow-system" target="_blank" rel="noreferrer">View repository ↗</a>
         </div>
       </article>
+    </div>
 
+    <div class="project-grid additional-projects">
       <article class="project">
         <div>
-          <div class="project-label">04 · Data &amp; Julia</div>
-          <h3>City Forecasting &amp; Interactive Dashboard</h3>
-          <p>A Julia based forecasting application with city data, modeling, forecasting, policy logic, generated plots, and a Dash and Plotly interactive dashboard.</p>
+          <div class="project-label">07 · Data engineering &amp; machine learning</div>
+          <h3>Customer 360 Analytics</h3>
+          <p>Built an analytics pipeline using the Brazilian Olist e-commerce dataset. Processed customer and order data with Python, Pandas, and SQL; developed RFM features, K-Means segmentation, repeat-purchase classification, and monthly revenue forecasting; and published analytical outputs to PostgreSQL for Power BI reporting.</p>
         </div>
         <div class="project-bottom">
-          <div class="chips"><span class="chip">Julia</span><span class="chip">DataFrames</span><span class="chip">CSV</span><span class="chip">Dash</span><span class="chip">PlotlyJS</span></div>
-          <a class="project-link" href="https://github.com/Visheshrb/csci_6221-Julia" target="_blank" rel="noreferrer">View repository ↗</a>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Scikit-learn</span><span class="chip">PostgreSQL</span><span class="chip">Power BI</span><span class="chip">FastAPI</span></div>
+          <a class="project-link" href="https://github.com/Visheshrb/Customer_360_Project" target="_blank" rel="noreferrer">View repository ↗</a>
         </div>
       </article>
-
       <article class="project">
         <div>
-          <div class="project-label">05 · Mobile &amp; backend</div>
-          <h3>Krishi Bandhu · Digital Farm OS</h3>
-          <p>A digital farm management platform with admin, farmer, and expert portals, a PostgreSQL backend, role based access, farmer profiles, crop cycles, and daily tasks.</p>
+          <div class="project-label">08 · Product engineering · In progress</div>
+          <h3>ResolveIQ — AI-Powered Service Desk</h3>
+          <p>Designing a multi-tenant service-desk application for ticket workflows, team collaboration, and knowledge access. Planned architecture combines a React frontend, Spring Boot backend, PostgreSQL, and a separate Python AI service for ticket summarization, classification, and retrieval-assisted suggestions.</p>
         </div>
         <div class="project-bottom">
-          <div class="chips"><span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">FastAPI</span><span class="chip">PostgreSQL</span></div>
-          <a class="project-link" href="https://github.com/Visheshrb/AgriOS-Intelligent-Farm-Management-Platform" target="_blank" rel="noreferrer">View repository ↗</a>
-        </div>
-      </article>
-
-      <article class="project">
-        <div>
-          <div class="project-label">06 · Computer architecture</div>
-          <h3>Computer Architecture Project</h3>
-          <p>A multi segment Java project built around progressively deeper computer architecture concepts and a more complex simulation of computer systems.</p>
-        </div>
-        <div class="project-bottom">
-          <div class="chips"><span class="chip">Java</span><span class="chip">Architecture</span><span class="chip">Simulation</span></div>
-          <a class="project-link" href="https://github.com/ritvikpdev/CS6461-Computer-Architecture-Project" target="_blank" rel="noreferrer">View repository ↗</a>
+          <div class="chips"><span class="chip">React</span><span class="chip">Spring Boot</span><span class="chip">PostgreSQL</span><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Ollama</span></div>
+          <span class="project-link">Project in progress</span>
         </div>
       </article>
     </div>
-
     <div style="margin-top:24px">
       <a class="button" href="https://github.com/Visheshrb" target="_blank" rel="noreferrer">Explore all public repositories ↗</a>
     </div>
@@ -362,19 +345,17 @@ footer{padding:0 0 35px;color:#8a94a3;font-size:12px}
       <article class="role-card">
         <div class="role-top">
           <div>
-            <div class="role-title">Research Assistant II, Technology Commercialization Office</div>
+            <div class="role-title">Research Assistant II</div>
             <div class="role-company">The George Washington University · Washington, DC</div>
           </div>
           <div class="role-meta">Aug 2026 · Present</div>
         </div>
         <ul>
-          <li>Review invention disclosures and emerging research innovations submitted by GW faculty and research teams as part of the university's technology evaluation and commercialization process.</li>
-          <li>Assess novelty, technical differentiation, patentability, prior art context, and commercialization potential to support proceed or do not proceed recommendations.</li>
-          <li>Translate complex academic research into structured technical findings that support intellectual property evaluation and commercialization decisions.</li>
+          <li>Review invention disclosures and emerging research innovations from GW faculty and research teams, assessing technical differentiation, novelty, patentability, prior-art context, and market potential.</li>
         </ul>
         <div class="crm">
           <strong>TCO commercialization CRM</strong>
-          <p>Built a CRM tool for the office's commercialization pipeline using Python, FastAPI, and PostgreSQL to organize and manage technology evaluation work.</p>
+          <p>Built a CRM tool using Python, FastAPI, and PostgreSQL to streamline academic research tracking and technology review workflows.</p>
         </div>
         <div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">PostgreSQL</span><span class="chip">Prior Art Analysis</span><span class="chip">Technical Due Diligence</span></div>
       </article>
@@ -388,9 +369,9 @@ footer{padding:0 0 35px;color:#8a94a3;font-size:12px}
           <div class="role-meta">Sep 2024 · Aug 2025</div>
         </div>
         <ul>
-          <li>Built an EDI mapper for customer interaction using Java, HTML, and Data Grapes, a proprietary database.</li>
-          <li>Developed features to convert raw text into JSON format, enabling structured data exchange in healthcare workflows using object oriented design, unit testing, and debugging.</li>
-          <li>Onboarded new joiners on the project framework and prototype development processes.</li>
+          <li>Developed a Java-based EDI mapper for a healthcare insurance product, working with HTML and Data Grapes, a proprietary database.</li>
+          <li>Implemented raw-text-to-JSON transformation features to support structured healthcare data exchange, applying object-oriented design, unit testing, and debugging.</li>
+          <li>Mentored new team members on the project framework, development processes, and implementation workflows.</li>
         </ul>
       </article>
 
@@ -403,9 +384,9 @@ footer{padding:0 0 35px;color:#8a94a3;font-size:12px}
           <div class="role-meta">Jun 2024 · Sep 2024</div>
         </div>
         <ul>
-          <li>Developed and updated web pages using Java, JavaScript, HTML, and CSS with EDI integration for a health insurance product.</li>
-          <li>Applied hands on knowledge of healthcare claims, billing, and data processing workflows.</li>
-          <li>Collaborated with senior engineers to test and debug EDI integration workflows across development and QA environments.</li>
+          <li>Developed healthcare web pages and UI enhancements using Java, JavaScript, HTML, and CSS, supporting EDI-integrated insurance workflows.</li>
+          <li>Worked with healthcare claims, billing, and data-processing workflows to support accurate insurance operations.</li>
+          <li>Collaborated with engineers to fix software defects and test EDI workflows across development and QA environments.</li>
         </ul>
       </article>
 
@@ -420,7 +401,7 @@ footer{padding:0 0 35px;color:#8a94a3;font-size:12px}
         <ul>
           <li>Built and maintained Billing ERP modules using Java, HTML, and XAMPP with MySQL for efficient data storage and retrieval.</li>
           <li>Designed and optimized billing workflows, database schemas, and data models.</li>
-          <li>Tested and debugged ERP modules to ensure accurate billing calculations and data integrity.</li>
+          <li>Tested ERP modules to verify billing calculations, database functionality, and application data integrity.</li>
         </ul>
       </article>
     </div>
@@ -438,13 +419,13 @@ footer{padding:0 0 35px;color:#8a94a3;font-size:12px}
     </div>
     <div class="skills-grid">
       <div class="skill-row"><div class="skill-name">Languages</div><div class="skill-value">Python, Java, JavaScript, C++, C, SQL, Julia</div></div>
-      <div class="skill-row"><div class="skill-name">Frameworks &amp; Libraries</div><div class="skill-value">React, Spring Boot, FastAPI, Flask, Angular, REST API, Flutter, PHP, HTML, CSS</div></div>
-      <div class="skill-row"><div class="skill-name">ML / AI</div><div class="skill-value">PyTorch, TensorFlow, OpenCV, Pandas, CNN, YOLO, RAG, LLM Transformers, Hugging Face, GenAI</div></div>
-      <div class="skill-row"><div class="skill-name">Database &amp; Cloud</div><div class="skill-value">PostgreSQL, MySQL, Microsoft Azure, AWS</div></div>
-      <div class="skill-row"><div class="skill-name">DevOps &amp; Tools</div><div class="skill-value">Docker, Kubernetes, Git, Postman, Jira, Power BI, SVN</div></div>
-      <div class="skill-row"><div class="skill-name">Methodologies</div><div class="skill-value">Agile, Scrum</div></div>
-      <div class="skill-row"><div class="skill-name">Research &amp; Evaluation</div><div class="skill-value">Technology Assessment, Invention Disclosure Review, Novelty Evaluation, Prior Art Analysis, Patentability Assessment, Technical Due Diligence, Commercialization Evaluation</div></div>
-      <div class="skill-row"><div class="skill-name">Certifications</div><div class="skill-value">Microsoft Azure Fundamentals, Azure AI Fundamentals, AWS Academy Graduate Cloud Developing Badge, Google AI</div></div>
+      <div class="skill-row"><div class="skill-name">Backend &amp; APIs</div><div class="skill-value">FastAPI, REST APIs, SQLAlchemy, Flask, Spring Boot</div></div>
+      <div class="skill-row"><div class="skill-name">ML / AI</div><div class="skill-value">PyTorch, TensorFlow, OpenCV, Pandas, CNN, YOLO, RAG, LLM Transformers, Hugging Face, Generative AI</div></div>
+      <div class="skill-row"><div class="skill-name">Frontend</div><div class="skill-value">React, Angular, Flutter, HTML, CSS, PHP</div></div>
+      <div class="skill-row"><div class="skill-name">Databases &amp; Cloud</div><div class="skill-value">PostgreSQL, MySQL, AWS, Microsoft Azure</div></div>
+      <div class="skill-row"><div class="skill-name">DevOps &amp; MLOps</div><div class="skill-value">Docker, Kubernetes, GitHub Actions, CI/CD Pipelines, Model Evaluation and Deployment, Git, Postman, Jira, SVN</div></div>
+      <div class="skill-row"></div>
+      <div class="skill-row"><div class="skill-name">Research</div><div class="skill-value">Technology Assessment, Invention Disclosure Review, Novelty Evaluation, Prior-Art Analysis, Patentability Assessment</div></div>
     </div>
   </div>
 </section>
@@ -461,10 +442,15 @@ footer{padding:0 0 35px;color:#8a94a3;font-size:12px}
       <div class="info-card">
         <h3>Education</h3>
         <p><strong>The George Washington University</strong><br>School of Engineering &amp; Applied Science · Washington, DC</p>
-        <p>M.S. in Computer Science · GPA 3.67 / 4.00 · Expected August 2027</p>
-        <p class="coursework"><strong>Coursework</strong><br>
-        Design &amp; Analysis of Algorithms · Machine Learning · Trustworthy AI · Advanced Software Paradigms · Computer Architecture · Database Systems II · Cloud Computing · Data Mining · Information Policy</p>
-        <p><strong>PES University</strong><br>B.Tech in Electronics and Communication, Minor in Computer Science · 2020 to 2024 · Bangalore, Karnataka</p>
+        <p>M.S. in Computer Science · GPA 3.74 / 4.00 · Expected May 2027</p>
+        <p class="coursework"><strong>Coursework</strong><br>Database Systems · Trustworthy AI · Machine Learning · Cloud Computing</p>
+        <p><strong>PES University</strong><br>Bachelor of Technology (B.Tech) in Electronics and Communication Engineering<br>Minor in Computer Science · 2020–2024 · Bangalore, India</p>
+      </div>
+      <div class="info-card">
+        <h3>Certifications</h3>
+        <div class="publication"><strong>Microsoft Certified: Azure Fundamentals</strong></div>
+        <div class="publication"><strong>Microsoft Certified: Azure AI Fundamentals</strong></div>
+        <p class="coursework">Additional credentials: AWS Academy Graduate Cloud Developing Badge · Google AI</p>
       </div>
       <div class="info-card">
         <h3>Publications</h3>
@@ -492,7 +478,7 @@ footer{padding:0 0 35px;color:#8a94a3;font-size:12px}
 <footer>
   <div class="container footer-inner">
     <div>© 2026 Vishesh Bhaddurgatte</div>
-    <div>Washington, DC · <a href="mailto:visheshrb@gmail.com">visheshrb@gmail.com</a></div>
+    <div>Arlington, VA · <a href="mailto:visheshrb@gmail.com">visheshrb@gmail.com</a></div>
   </div>
 </footer>
 </body>
