@@ -128,8 +128,9 @@ h1{
 .metric b{font-family:Manrope;font-size:31px;letter-spacing:-.06em;display:block}
 .metric span{font-size:10px;color:var(--muted2);font-weight:700}
 .featured .metric span{color:#b9c8db}
-.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:18px}
-.project-grid .project{min-height:330px}\n#work > .container{width:min(1440px,calc(100% - 64px));margin-left:auto;margin-right:auto}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:18px;align-items:stretch}
+.project-grid .project{min-height:330px}
+#work > .container{width:min(1240px,calc(100% - 64px));margin-left:auto;margin-right:auto}
 
 .experience{display:grid;grid-template-columns:.75fr 1.25fr;gap:80px}
 .sticky-note{position:sticky;top:105px;align-self:start}
@@ -256,14 +257,14 @@ footer{padding:0 0 35px;color:#8a94a3;font-size:12px}
         <div class="section-kicker">Selected work</div>
         <h2 class="section-title">Things I have built.</h2>
       </div>
-      <p class="section-intro">Projects across AI systems, customer analytics, healthcare software, computer vision, and full-stack product development.</p>
+      <p class="section-intro">Projects across AI systems, computer vision, healthcare software, customer analytics, and product engineering.</p>
     </div>
 
-    <div class="feature-grid">
+    <div class="project-grid">
       <article class="project featured">
         <div>
           <div class="project-label">01 · AI systems</div>
-          <h3>Autonomous Multi Agent Business Operator</h3>
+          <h3>Autonomous Multi-Agent Business Operator</h3>
           <p>An AI-powered application that converts business goals into structured growth and marketing plans. Built a FastAPI backend with locally hosted Llama 3.2, persistent RAG memory using FAISS and Sentence-Transformers, PostgreSQL storage, REST APIs, and React integration with structured-output recovery logic.</p>
         </div>
         <div class="project-bottom">
@@ -279,22 +280,17 @@ footer{padding:0 0 35px;color:#8a94a3;font-size:12px}
           <div class="project-label">02 · Computer vision</div>
           <h3>Detection of Adulterants in Pistachio</h3>
           <p>Developed a computer-vision pipeline to detect pea and spinach adulterants in pistachio samples using a custom-labeled dataset and YOLOv5. Implemented image and live-video inference with OpenCV and an interpretable pure-versus-adulterated output.</p>
-            <div class="metric"><b>140</b><span>FPS</span></div>
-            <div class="metric"><b>14 MB</b><span>model</span></div>
-          </div>
         </div>
         <div class="project-bottom">
           <div class="chips"><span class="chip">Python</span><span class="chip">YOLOv5</span><span class="chip">OpenCV</span><span class="chip">Detectron2</span></div>
           <a class="project-link" href="https://github.com/Visheshrb/pista_yolo" target="_blank" rel="noreferrer">View repository ↗</a>
         </div>
       </article>
-    </div>
 
-    <div class="project-grid">
       <article class="project">
         <div>
           <div class="project-label">03 · Healthcare</div>
-          <h3>Clinic Appointment &amp; No Show Risk Prediction</h3>
+          <h3>Clinic Appointment &amp; No-Show Risk Prediction</h3>
           <p>Healthcare appointment platform for patient, doctor, and appointment workflows, combining a React interface, Spring Boot services, PostgreSQL, JWT authentication, and a Python/FastAPI no-show risk-scoring component.</p>
         </div>
         <div class="project-bottom">
@@ -302,12 +298,10 @@ footer{padding:0 0 35px;color:#8a94a3;font-size:12px}
           <a class="project-link" href="https://github.com/Visheshrb/Clinic-noshow-system" target="_blank" rel="noreferrer">View repository ↗</a>
         </div>
       </article>
-    </div>
 
-    <div class="project-grid additional-projects">
       <article class="project">
         <div>
-          <div class="project-label">07 · Data engineering &amp; machine learning</div>
+          <div class="project-label">04 · Data engineering &amp; machine learning</div>
           <h3>Customer 360 Analytics</h3>
           <p>Built an analytics pipeline using the Brazilian Olist e-commerce dataset. Processed customer and order data with Python, Pandas, and SQL; developed RFM features, K-Means segmentation, repeat-purchase classification, and monthly revenue forecasting; and published analytical outputs to PostgreSQL for Power BI reporting.</p>
         </div>
@@ -316,9 +310,10 @@ footer{padding:0 0 35px;color:#8a94a3;font-size:12px}
           <a class="project-link" href="https://github.com/Visheshrb/Customer_360_Project" target="_blank" rel="noreferrer">View repository ↗</a>
         </div>
       </article>
+
       <article class="project">
         <div>
-          <div class="project-label">08 · Product engineering · In progress</div>
+          <div class="project-label">05 · Product engineering · In progress</div>
           <h3>ResolveIQ — AI-Powered Service Desk</h3>
           <p>Designing a multi-tenant service-desk application for ticket workflows, team collaboration, and knowledge access. Planned architecture combines a React frontend, Spring Boot backend, PostgreSQL, and a separate Python AI service for ticket summarization, classification, and retrieval-assisted suggestions.</p>
         </div>
@@ -328,6 +323,7 @@ footer{padding:0 0 35px;color:#8a94a3;font-size:12px}
         </div>
       </article>
     </div>
+
     <div style="margin-top:24px">
       <a class="button" href="https://github.com/Visheshrb" target="_blank" rel="noreferrer">Explore all public repositories ↗</a>
     </div>
